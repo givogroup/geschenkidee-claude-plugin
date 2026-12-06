@@ -1,0 +1,18 @@
+{
+  "name": "geschenkidee-gift-finder",
+  "version": "1.0.0",
+  "description": "Gift ideas to order in Germany with geschenkidee.de: experience gifts, vouchers, hotel stays and gift boxes, with current prices and a link to the basket.",
+  "author": {
+    "name": "GIVO Group B.V.",
+    "url": "https://geschenkidee.de"
+  },
+  "homepage": "https://geschenkidee.de/ki-assistent",
+  "repository": "https://github.com/givogroup/geschenkidee-claude-plugin",
+  "license": "MIT",
+  "keywords": ["gifts", "geschenke", "germany", "experiences", "vouchers", "shopping"],
+  "icon": "assets/logo.png",
+  "documentationUrl": "https://geschenkidee.de/ki-assistent",
+  "supportUrl": "https://geschenkidee.de/kontakt",
+  "privacyPolicyUrl": "https://geschenkidee.de/datenschutz",
+  "termsOfServiceUrl": "https://geschenkidee.de/agb"
+}

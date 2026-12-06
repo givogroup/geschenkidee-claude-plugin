@@ -1,0 +1,15 @@
+{
+  "name": "geschenkidee",
+  "description": "Claude plugins from geschenkidee.de, an online gift shop in Germany.",
+  "owner": {
+    "name": "GIVO Group B.V.",
+    "url": "https://geschenkidee.de"
+  },
+  "plugins": [
+    {
+      "name": "geschenkidee-gift-finder",
+      "source": "./",
+      "description": "Gift ideas to order in Germany with geschenkidee.de: experience gifts, vouchers, hotel stays and gift boxes."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "geschenkidee": {
+      "type": "http",
+      "url": "https://mcp.geschenkidee.de/mcp"
+    }
+  }
+}
