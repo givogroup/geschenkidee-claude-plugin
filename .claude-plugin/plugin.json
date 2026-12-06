@@ -10,7 +10,7 @@
   "repository": "https://github.com/givogroup/geschenkidee-claude-plugin",
   "license": "MIT",
   "keywords": ["gifts", "geschenke", "germany", "experiences", "vouchers", "shopping"],
-  "icon": "assets/logo.png",
+  "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://geschenkidee.de/ki-assistent",
   "supportUrl": "https://geschenkidee.de/kontakt",
   "privacyPolicyUrl": "https://geschenkidee.de/datenschutz",
