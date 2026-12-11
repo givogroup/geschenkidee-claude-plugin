@@ -1,7 +1,7 @@
 {
   "name": "geschenkidee-gift-finder",
-  "version": "1.0.0",
-  "description": "Gift ideas to order in Germany with geschenkidee.de: experience gifts, vouchers, hotel stays and gift boxes, with current prices and a link to the basket.",
+  "version": "1.0.1",
+  "description": "Gift ideas to order in Germany from the Geschenkidee online shop: experience gifts, vouchers, hotel stays and gift boxes, with current prices and a link to the basket.",
   "author": {
     "name": "GIVO Group B.V.",
     "url": "https://geschenkidee.de"

@@ -1,16 +1,16 @@
 ---
 name: geschenkidee-gift-finder
-description: Gift ideas to order in Germany via geschenkidee.de - experiences, Gutscheine, hotel stays, gift boxes. Use for a gift for someone (dad, mum, partner, friend), also in a German city.
+description: Gift ideas to order in Germany from the Geschenkidee online shop - experiences, Gutscheine, hotel stays, gift boxes. Use for a gift for someone (dad, mum, partner, friend), also in a German city.
 ---
 
-# Gift finder for geschenkidee.de
+# Gift finder for the Geschenkidee shop
 
-This skill helps someone choose a gift they can order on geschenkidee.de. It
-needs the geschenkidee.de connector, with its tools `search_gifts`,
+This skill helps someone choose a gift they can order from the Geschenkidee
+shop. It needs the Geschenkidee connector, with its tools `search_gifts`,
 `gift_details` and `shop_faq`. If those tools are not available, say that the
-geschenkidee.de connector is not connected and help without it. Without the
-connector, don't state facts about geschenkidee.de, such as delivery, prices
-or voucher validity.
+Geschenkidee connector is not connected and help without it. Without the
+connector, don't state facts about the shop, such as delivery, prices or
+voucher validity.
 
 ## 1. Find out what is needed
 
@@ -62,8 +62,8 @@ two examples.
 
 ## 5. Ordering
 
-Each option has a link that opens the gift on geschenkidee.de with that option
-in the basket. Nothing is bought until the person pays on the site. Never say
+Each option has a link that opens the gift in the Geschenkidee shop with that
+option in the basket. Nothing is bought until the person pays on the site. Never say
 an order has been placed.
 
 ## Language
