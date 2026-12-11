@@ -4,6 +4,9 @@ Helps you find a gift you can order on [geschenkidee.de](https://geschenkidee.de
 an online gift shop in Germany run by GIVO Group B.V.: experience gifts
 (Erlebnisgeschenke), gift vouchers (Gutscheine), hotel stays and gift boxes.
 
+Add it to Claude from the
+[Claude plugin directory](https://claude.ai/customize/plugins/id/0945292d-a872-40f8-863a-58e67a62b8d3%40anthropic-plugin-directory?via=directory).
+
 ## What's inside
 
 - **Skill `geschenkidee-gift-finder`**: asks at most two short questions (who
