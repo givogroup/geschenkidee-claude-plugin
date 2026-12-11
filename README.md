@@ -9,14 +9,8 @@ an online gift shop in Germany run by GIVO Group B.V.: experience gifts
 - **Skill `geschenkidee-gift-finder`**: asks at most two short questions (who
   the gift is for, where in Germany, budget), searches the shop and shows 3 to 5
   gifts with their price and why they fit.
-- **Connector geschenkidee.de** (`https://mcp.geschenkidee.de/mcp`): searches
-  gifts, shows the details of one gift and answers questions about delivery,
-  validity and returns. All tools only read data. No account is needed.
-
-## Install
-
-Find **Geschenkidee Gift Finder** in the Claude plugin directory (Customize →
-Plugins) and add it. The skill and the connector are added together.
+- **Connector geschenkidee.de**: searches gifts, shows the details of one gift
+  and answers questions about delivery, validity and returns. All tools only read data. No account is needed.
 
 ## Ordering
 
@@ -37,6 +31,6 @@ bought in Claude: you check the basket and pay on the website.
 
 ## License
 
-The files in this repository are under the MIT license (see `LICENSE`). The
-names "geschenkidee.de" and "GIVO" and the logo are trademarks of GIVO Group
-B.V. and are not covered by that license.
+The files in this repository are under the MIT license. The names
+"geschenkidee.de" and "GIVO" and the logo are trademarks of GIVO Group B.V. and
+are not covered by that license.
