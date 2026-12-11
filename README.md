@@ -15,13 +15,8 @@ an online gift shop in Germany run by GIVO Group B.V.: experience gifts
 
 ## Install
 
-- **Claude (web and desktop):** Customize → Plugins → Add → Add marketplace →
-  `givogroup/geschenkidee-claude-plugin`, then add **geschenkidee-gift-finder**.
-- **Claude Code:**
-
-  ```
-  /plugin install geschenkidee-gift-finder --marketplace givogroup/geschenkidee-claude-plugin
-  ```
+Find **Geschenkidee Gift Finder** in the Claude plugin directory (Customize →
+Plugins) and add it. The skill and the connector are added together.
 
 ## Ordering
 
